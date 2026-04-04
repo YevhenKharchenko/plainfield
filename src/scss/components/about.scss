@@ -1,0 +1,84 @@
+.about-section {
+  @include media(desktop) {
+  }
+}
+
+.about-bg-wrapper {
+  padding-top: 80px;
+  padding-bottom: 64px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 375px;
+  background-image: url(../img/about/about-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+
+  @include media(desktop) {
+    padding-top: 120px;
+    padding-bottom: 104px;
+    max-width: 1440px;
+    background-image: url(../img/about/about-bg-desk.jpg);
+  }
+}
+
+.about-container {
+  @include media(desktop) {
+  }
+}
+
+.about-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    gap: 64px;
+  }
+}
+
+.about-title {
+  @include media(desktop) {
+    width: 100%;
+    max-width: 372px;
+    margin-bottom: 0;
+  }
+}
+
+.about-text-wrapper {
+  @include media(desktop) {
+    max-width: 428px;
+  }
+}
+
+.about-subtitle {
+  @include media(desktop) {
+  }
+}
+
+.about-text {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #626262;
+
+  @include media(desktop) {
+    font-size: 18px;
+  }
+}
+
+.about-top-text {
+  margin-bottom: 8px;
+
+  @include media(desktop) {
+  }
+}
+
+.about-bottom-text {
+  @include media(desktop) {
+  }
+}
