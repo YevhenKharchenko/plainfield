@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drawing Plane | Fly and Create Sky Art Adventure</title>
+    <meta
+      name="description"
+      content="Drawing Plane is a creative flight adventure where you pilot a plane and create stunning sky artwork. Upgrade your aircraft, compete with rivals, and become the ultimate pilot-artist."
+    />
+    <meta
+      name="keywords"
+      content="drawing game, flight game, creative flying game, plane art game, arcade flight adventure, pilot artist game"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/plainfield/favicon.png" />
+    
+    <script type="module" crossorigin src="/plainfield/commonHelpers3.js"></script>
+    <link rel="modulepreload" crossorigin href="/plainfield/assets/header-84ea2e3f.js">
+    <link rel="modulepreload" crossorigin href="/plainfield/assets/vendor-0d74985d.js">
+    <link rel="stylesheet" href="/plainfield/assets/header-2210c857.css">
+    <link rel="stylesheet" href="/plainfield/assets/vendor-fb046256.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="container header-container">
+    <nav class="nav">
+      <a class="header-logo-link" href="./">
+        <img
+          class="header-logo-img"
+          src="/plainfield/assets/header-logo-d06f6133.png"
+          alt="Logo"
+          width="40"
+          height="40"
+      /></a>
+      <ul class="nav-list">
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#about">THE STORY</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#gameplay">GAMEPLAY</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#battles">SKY BATTLES</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#upgrades">UPGRADES</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#gallery">Gallery</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#features"
+            >WHY DRAWING PLANE</a
+          >
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#faq">FAQ</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#contact">Contact</a>
+        </li>
+      </ul>
+      <button class="nav-btn" type="button" aria-label="Open mobile menu">
+        <svg class="menu-icon" width="40" height="40">
+          <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-menu"></use>
+        </svg>
+      </button>
+      <button class="close-btn" type="button" aria-label="Close mobile menu">
+        <svg class="close-icon" width="40" height="40">
+          <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-close"></use>
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+    <div class="context-menu">
+  <nav class="context-nav">
+    <ul class="context-nav-list">
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#about">THE STORY</a>
+      </li>
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#gameplay">GAMEPLAY</a>
+      </li>
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#battles">SKY BATTLES</a>
+      </li>
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#upgrades">UPGRADES</a>
+      </li>
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#gallery">Gallery</a>
+      </li>
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#features"
+          >WHY DRAWING PLANE</a
+        >
+      </li>
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#faq">FAQ</a>
+      </li>
+      <li class="context-list-item">
+        <a class="nav-list-link" href="./index.html#contact">Contact</a>
+      </li>
+    </ul>
+  </nav>
+</div>
+
+    <main>
+      <section class="section hero-section" id="home">
+  <div class="hero-bg-wrapper">
+    <div class="container hero-container">
+      <div class="hero-content-wrapper">
+        <h1 class="hero-main-title">Drawing Plane</h1>
+        <p class="hero-text hero-top-text">
+          Follow Joe, a farmer with big dreams, as he transforms from a humble
+          cropduster pilot into a legendary sky artist. You'll sketch amazing
+          designs over farmland, go head-to-head with other flying artists, soup
+          up your ride, and show everyone that being creative beats just about
+          anything.
+        </p>
+        <p class="hero-text hero-bottom-text">
+          This isn’t just about flying. It’s about ambition, persistence, and
+          turning dreams into motion.
+        </p>
+        <a
+          class="hero-btn"
+          href="https://play.google.com/store/apps/details?id=com.DefaultCompany.PlaneMobile&hl=en&gl=us"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="playstore-icon" width="30" height="34">
+            <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-playstore"></use>
+          </svg>
+          <div class="hero-btn-text-wrapper">
+            <p class="her-btn-top-text">GET IT ON</p>
+            <p class="her-btn-bottom-text">Google Play</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section about-section" id="about">
+  <div class="about-bg-wrapper">
+    <div class="container about-container">
+      <div class="about-content-wrapper">
+        <div class="about-top-wrapper">
+          <div class="about-top-text-wrapper">
+            <h2 class="section-title about-title">THE STORY OF JOE</h2>
+            <p class="section-subtitle about-subtitle">
+              Joe was a farmer with responsibilities — crops to tend, family to
+              support, and little time for dreams. But inside him lived an
+              artist.
+            </p>
+            <div class="about-text-container">
+              <p class="about-text">
+                He practiced drawing in sand and mud, experimenting with his old
+                cropduster plane whenever he had a spare moment. Encouraged by a
+                local pilot-artist, Joe committed to daily practice. Slowly, his
+                skill improved. His sky drawings gained attention, and he earned
+                the title of Best Local Artist of the Three Windmills.
+              </p>
+              <p class="about-text">But success only fueled his ambition.</p>
+            </div>
+          </div>
+          <picture>
+            <source
+              srcset="/plainfield/assets/about-img1-desk-e9c0c177.png "
+              media="(min-width: 1440px)"
+              width="512"
+              height="375" />
+            <source
+              srcset="/plainfield/assets/about-img1-mob-85340ce4.png "
+              width="343"
+              height="251" />
+            <img
+              class="about-img1"
+              src="/plainfield/assets/about-img1-mob-85340ce4.png"
+              alt="Screenshot of the game"
+              width="343"
+              height="251"
+              loading="lazy"
+          /></picture>
+        </div>
+        <div class="about-bottom-wrapper">
+          <div class="about-text-container">
+            <p class="about-text">
+              Determined to become the best in the state — and eventually the
+              country — Joe left home to compete. Along the way, he faced fierce
+              rivals, including a cheating pilot who broke the rules with water
+              cannons and destructive weapons. Joe’s plane was damaged, but his
+              spirit remained unbroken.
+            </p>
+            <p class="about-text">
+              He repaired, upgraded, and returned stronger.
+            </p>
+            <p class="about-text">
+              Now it’s your turn to join Joe in the skies.
+            </p>
+          </div>
+          <picture>
+            <source
+              srcset="/plainfield/assets/about-img2-desk-91c71eda.png "
+              media="(min-width: 1440px)"
+              width="512"
+              height="407" />
+            <source
+              srcset="/plainfield/assets/about-img2-mob-48c0955e.png "
+              width="343"
+              height="273" />
+            <img
+              class="about-img2"
+              src="/plainfield/assets/about-img2-mob-48c0955e.png"
+              alt="Screenshot of the game"
+              width="343"
+              height="273"
+              loading="lazy"
+          /></picture>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section gameplay-section" id="gameplay">
+  <div class="gameplay-bg-wrapper">
+    <div class="container gameplay-container">
+      <div class="gameplay-content-wrapper">
+        <div class="gameplay-text-wrapper">
+          <h2 class="section-title gameplay-title">GAMEPLAY</h2>
+          <p class="section-subtitle gameplay-subtitle">
+            Create Art While You Fly
+          </p>
+          <p class="gameplay-top-text">
+            It's like being a pilot and an artist rolled into one - you've gotta
+            nail both the flying and the creative stuff.
+          </p>
+        </div>
+        <ul class="gameplay-list">
+          <li class="gameplay-list-item">
+            <svg class="gameplay-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-gameplay1"></use>
+            </svg>
+            <p class="gameplay-item-text">
+              Pilot your plane smoothly across open landscapes
+            </p>
+          </li>
+          <li class="gameplay-list-item">
+            <svg class="gameplay-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-gameplay2"></use>
+            </svg>
+            <p class="gameplay-item-text">
+              Draw lines and shapes using customizable brush tools
+            </p>
+          </li>
+          <li class="gameplay-list-item">
+            <svg class="gameplay-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-gameplay3"></use>
+            </svg>
+            <p class="gameplay-item-text">Adjust brush color and thickness</p>
+          </li>
+          <li class="gameplay-list-item">
+            <svg class="gameplay-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-gameplay4"></use>
+            </svg>
+            <p class="gameplay-item-text">
+              Save your best creations to your gallery
+            </p>
+          </li>
+          <li class="gameplay-list-item">
+            <svg class="gameplay-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-gameplay5"></use>
+            </svg>
+            <p class="gameplay-item-text">Share your sky art with friends</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section battles-section" id="battles">
+  <div class="battles-bg-wrapper">
+    <div class="container battles-container">
+      <div class="battles-content-wrapper">
+        <div class="battles-text-wrapper">
+          <h2 class="section-title battles-title">
+            SKY BATTLES & RIVAL PILOTS
+          </h2>
+          <p class="section-subtitle battles-subtitle">
+            Joe’s journey isn’t peaceful.
+          </p>
+          <div class="battles-text-container">
+            <p class="battles-text">
+              Compete against other pilot-artists who try to disrupt your
+              masterpiece. Some play fair. Others don’t. Face opponents who
+              attempt to sabotage your flight using unconventional tactics.
+              Outmaneuver them, protect your aircraft, and continue drawing
+              without losing control.
+            </p>
+            <p class="battles-text">
+              Each fight really puts you to the test - you've got to fly like a
+              pro AND keep your artistic vision intact.
+            </p>
+          </div>
+        </div>
+        <picture>
+          <source
+            srcset="/plainfield/assets/battles-img-desk-02f17d11.png "
+            media="(min-width: 1440px)"
+            width="512"
+            height="394" />
+          <source
+            srcset="/plainfield/assets/battles-img-mob-ef59afec.png "
+            width="343"
+            height="244" />
+          <img
+            class="battles-img"
+            src="/plainfield/assets/battles-img-mob-ef59afec.png"
+            alt="Screenshot of the game"
+            width="343"
+            height="244"
+            loading="lazy"
+        /></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="upgrades-section section" id="upgrades">
+  <div class="upgrades-section-wrapper">
+    <div class="container upgrades-container">
+      <h2 class="section-title upgrades-title">PLANE UPGRADES</h2>
+      <p class="section-subtitle upgrades-subtitle">
+        Joe’s old cropduster isn’t enough to dominate the skies forever.
+      </p>
+      <p class="upgrades-text">
+        Save money, invest wisely, and unlock new aircraft that match your
+        flying style.
+      </p>
+      <ul class="upgrades-list">
+        <li class="upgrades-list-item">
+          <img
+            class="upgrades-img"
+            src="/plainfield/assets/upgrades-img1-f565af7c.png"
+            alt="Screenshot of the game"
+            width="120"
+            height="120"
+            loading="lazy"
+          />
+          <p class="upgrades-item-text">Fuel tank for longer flights</p>
+        </li>
+        <li class="upgrades-list-item">
+          <img
+            class="upgrades-img"
+            src="/plainfield/assets/upgrades-img2-947682a7.png"
+            alt="Screenshot of the game"
+            width="120"
+            height="120"
+            loading="lazy"
+          />
+          <p class="upgrades-item-text">Engine for stronger performance</p>
+        </li>
+        <li class="upgrades-list-item">
+          <img
+            class="upgrades-img"
+            src="/plainfield/assets/upgrades-img3-031d97a7.png"
+            alt="Screenshot of the game"
+            width="120"
+            height="120"
+            loading="lazy"
+          />
+          <p class="upgrades-item-text">Body for durability</p>
+        </li>
+        <li class="upgrades-list-item">
+          <img
+            class="upgrades-img"
+            src="/plainfield/assets/upgrades-img4-fe7fb72f.png"
+            alt="Screenshot of the game"
+            width="120"
+            height="120"
+            loading="lazy"
+          />
+          <p class="upgrades-item-text">Visual style for personalization</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+      <section class="gallery-section section" id="gallery">
+  <div class="gallery-bg-wrapper">
+    <div class="container gallery-container">
+      <div class="gallery-content-wrapper">
+        <h2 class="section-title gallery-title">GALLERY & SHARING</h2>
+        <p class="section-subtitle gallery-subtitle">
+          Your best sky drawings are saved in a personal gallery.
+        </p>
+        <p class="gallery-text">
+          Revisit your most impressive artworks anytime. Compare your progress.
+          Share your creations with friends and show the world your aerial
+          talent.
+        </p>
+        <div class="gallery-swiper-container">
+          <ul class="swiper-wrapper gallery-swiper-wrapper">
+            <li class="swiper-slide gallery-slide">
+              <picture>
+                <source
+                  srcset="/plainfield/assets/gallery-img1-desk-6766269f.png "
+                  media="(min-width: 1440px)"
+                  width="416"
+                  height="203" />
+                <source
+                  srcset="/plainfield/assets/gallery-img1-mob-0f1da0cc.png "
+                  width="343"
+                  height="167" />
+                <img
+                  class="gallery-img"
+                  src="/plainfield/assets/gallery-img1-mob-0f1da0cc.png"
+                  alt="Screenshot of the game"
+                  width="343"
+                  height="167"
+                  loading="lazy"
+              /></picture>
+            </li>
+            <li class="swiper-slide gallery-slide">
+              <picture>
+                <source
+                  srcset="/plainfield/assets/gallery-img2-desk-a3251053.png "
+                  media="(min-width: 1440px)"
+                  width="416"
+                  height="203" />
+                <source
+                  srcset="/plainfield/assets/gallery-img2-mob-ae060736.png "
+                  width="343"
+                  height="167" />
+                <img
+                  class="gallery-img"
+                  src="/plainfield/assets/gallery-img2-mob-ae060736.png"
+                  alt="Screenshot of the game"
+                  width="343"
+                  height="167"
+                  loading="lazy"
+              /></picture>
+            </li>
+            <li class="swiper-slide gallery-slide">
+              <picture>
+                <source
+                  srcset="/plainfield/assets/gallery-img3-desk-f9804d56.png "
+                  media="(min-width: 1440px)"
+                  width="416"
+                  height="203" />
+                <source
+                  srcset="/plainfield/assets/gallery-img3-mob-c0209bde.png "
+                  width="343"
+                  height="167" />
+                <img
+                  class="gallery-img"
+                  src="/plainfield/assets/gallery-img3-mob-c0209bde.png"
+                  alt="Screenshot of the game"
+                  width="343"
+                  height="167"
+                  loading="lazy"
+              /></picture>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section features-section" id="features">
+  <div class="features-bg-wrapper">
+    <div class="container features-container">
+      <div class="features-content-wrapper">
+        <h2 class="section-title features-title">
+          WHY DRAWING PLANE IS UNIQUE
+        </h2>
+        <ul class="features-list">
+          <li class="features-list-item">
+            <svg class="features-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-check"></use>
+            </svg>
+            <p class="features-item-text">A story-driven arcade experience</p>
+          </li>
+          <li class="features-list-item">
+            <svg class="features-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-check"></use>
+            </svg>
+            <p class="features-item-text">
+              Creative drawing mechanics combined with flight control
+            </p>
+          </li>
+          <li class="features-list-item">
+            <svg class="features-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-check"></use>
+            </svg>
+            <p class="features-item-text">Customizable brushes and aircraft</p>
+          </li>
+          <li class="features-list-item">
+            <svg class="features-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-check"></use>
+            </svg>
+            <p class="features-item-text">Competitive sky challenges</p>
+          </li>
+          <li class="features-list-item">
+            <svg class="features-icon" width="24" height="24">
+              <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-check"></use>
+            </svg>
+            <p class="features-item-text">
+              Emotional journey of growth and perseverance
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <img
+      class="features-img-desk"
+      src="/plainfield/assets/features-img-desk-3fada2df.png"
+      alt="Screenshot of the game"
+      loading="lazy"
+    />
+  </div>
+</section>
+
+      <section class="section details-section" id="details">
+  <div class="details-bg-wrapper">
+    <div class="container details-container">
+      <div class="details-content-wrapper">
+        <div class="details-text-wrapper">
+          <h2 class="section-title details-title">GAME DETAILS</h2>
+          <p class="details-text">
+            Version: 1.0.3<br />
+            Requires Android: 5.1 and up<br />
+            Released on: Oct 1, 2023
+          </p>
+        </div>
+        <picture>
+          <source
+            srcset="/plainfield/assets/details-img-desk-256ec791.png "
+            media="(min-width: 1440px)"
+            width="512"
+            height="350" />
+          <source
+            srcset="/plainfield/assets/details-img-mob-9eaaf892.png "
+            width="343"
+            height="234" />
+          <img
+            class="details-img"
+            src="/plainfield/assets/details-img-mob-9eaaf892.png"
+            alt="Screenshot of the game"
+            width="343"
+            height="234"
+            loading="lazy"
+        /></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section faq-section" id="faq">
+  <div class="faq-bg-wrapper">
+    <div class="container faq-container">
+      <div class="faq-content-wrapper">
+        <h2 class="section-title faq-title">FAQ</h2>
+        <ul class="faq-list">
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text"
+                >Is Drawing Plane a drawing game or a flight game?</span
+              >
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="32" height="32">
+                  <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-caret"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              It’s both. You pilot the plane directly while creating artistic
+              patterns in the sky. The game blends flight control mechanics with
+              creative drawing tools, offering a unique hybrid experience.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text">Can I customize my drawings?</span>
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="32" height="32">
+                  <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-caret"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes. You can adjust brush colors and line thickness to create
+              personalized artwork. As you progress, you gain more creative
+              freedom and control over your style.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text">Are there battles in the game?</span>
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="32" height="32">
+                  <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-caret"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes. Joe encounters rival pilot-artists during his journey. Some
+              opponents use unfair tactics, so you must maneuver carefully and
+              protect your aircraft while continuing to draw.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text">Can I upgrade my plane?</span>
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="32" height="32">
+                  <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-caret"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Absolutely. You can improve the engine, fuel tank, body, and
+              overall performance. Upgrading helps you fly longer, handle
+              better, and compete more effectively.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text">Can I save and share my artwork?</span>
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="32" height="32">
+                  <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-caret"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes. Your best drawings are stored in a gallery. You can review
+              your progress and share your creations with friends.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section contact-section" id="contact">
+  <div class="contact-bg-wrapper">
+    <div class="container contact-container">
+      <div class="contact-content-wrapper">
+        <div class="contact-text-wrapper">
+          <h2 class="section-title contact-title">Contact</h2>
+          <p class="section-subtitle contact-subtitle">
+            For feedback or support inquiries:
+          </p>
+          <p class="contact-text">
+            Hit us up with your ideas, feedback, or just tell us about your own
+            flying adventures!
+          </p>
+        </div>
+        <a href="mailto:info@plainfield.pro" class="contact-link"
+          ><span>info@plainfield.pro</span>
+          <svg class="email-icon" width="40" height="40">
+            <use href="/plainfield/assets/sprite-a4acebe7.svg#icon-email"></use></svg
+        ></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+    <footer class="footer" id="footer">
+  <div class="container footer-container">
+    <nav class="footer-nav">
+      <ul class="footer-list">
+        <li class="footer-list-item">
+          <a class="footer-link" href="./privacy-policy.html">Privacy Policy</a>
+        </li>
+        <li class="footer-list-item">
+          <a class="footer-link" href="./terms-and-conditions.html"
+            >Terms and Conditions</a
+          >
+        </li>
+        <li class="footer-list-item">
+          <a class="footer-link" href="./cookies-policy.html">Cookies Policy</a>
+        </li>
+      </ul>
+    </nav>
+    <p class="footer-text">© 2026 plainfield.pro. All rights reserved.</p>
+  </div>
+</footer>
+
+    <section id="cookie-banner" class="cookie-banner-section">
+  <div class="cookie-banner-wrapper">
+    <p class="cookie-banner-text">
+      We use cookies to enhance your experience while using our website. By
+      continuing to use this site, you consent to our use of cookies.
+    </p>
+    <div class="cookie-banner-buttons">
+      <button class="cookie-accept-btn" id="cookie-accept">Accept</button>
+      <button class="cookie-decline-btn" id="cookie-decline">Reject</button>
+    </div>
+  </div>
+</section>
+
+
+    
+  </body>
+</html>
