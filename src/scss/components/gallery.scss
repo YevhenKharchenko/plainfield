@@ -1,21 +1,21 @@
 .gallery-section {
-  background: #fcf4e7;
+  background: #efefe5;
 
   @include media(desktop) {
   }
 }
 
 .gallery-bg-wrapper {
-  padding-top: 64px;
-  padding-bottom: 64px;
+  padding-top: 56px;
+  padding-bottom: 56px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
   overflow: hidden;
 
   @include media(desktop) {
-    padding-top: 104px;
-    padding-bottom: 104px;
+    padding-top: 80px;
+    padding-bottom: 80px;
     max-width: 1440px;
   }
 }
@@ -32,20 +32,32 @@
 
 .gallery-title {
   text-align: center;
-  margin-bottom: 24px;
 
   @include media(desktop) {
-    margin-bottom: 64px;
   }
 }
 
 .gallery-subtitle {
   text-align: center;
-  color: #343434;
+  color: #6a6a6a;
+  margin-bottom: 4px;
+
+  @include media(desktop) {
+  }
+}
+
+.gallery-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: center;
+  color: #6a6a6a;
   margin-bottom: 40px;
 
   @include media(desktop) {
-    max-width: 714px;
+    font-size: 18px;
+    max-width: 640px;
     margin-left: auto;
     margin-right: auto;
     margin-bottom: 64px;
@@ -68,6 +80,10 @@
 
 .gallery-swiper-wrapper {
   @include media(desktop) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
   }
 }
 
@@ -76,7 +92,7 @@
   max-width: 343px;
 
   @include media(desktop) {
-    max-width: 304px;
+    max-width: 416px;
   }
 }
 

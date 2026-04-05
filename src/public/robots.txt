@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://wideframe.space/sitemap.xml
+Sitemap: https://plainfield.pro/sitemap.xml

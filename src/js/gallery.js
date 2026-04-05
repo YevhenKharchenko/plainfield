@@ -10,14 +10,17 @@ gallerySwiper = new Swiper('.gallery-swiper-container', {
   centeredSlides: true,
   slidesPerView: 1,
   initialSlide: 0,
-  spaceBetween: 32,
+  spaceBetween: 24,
   grabCursor: true,
   allowTouchMove: true,
   speed: 500,
   breakpoints: {
     1440: {
-      slidesPerView: 'auto',
+      slidesPerView: 3,
+      spaceBetween: 0,
       centeredSlides: false,
+      grabCursor: false,
+      allowTouchMove: false,
     },
   },
   on: {
